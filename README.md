@@ -1,5 +1,7 @@
 # AI Coding Best Practice
 
+本仓库存放 [AI Coding Best Practice](https://kasong.cc/) 课程的配套物料。
+
 ## [maintain-observability](skills/maintain-observability/SKILL.md)
 
 从一条真实需求出发，查清谁做了什么、哪版代码通过了哪些测试、最终上线了什么，以及哪些环节还缺证据。
