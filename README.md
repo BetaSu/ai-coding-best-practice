@@ -14,8 +14,6 @@
 
 > 用 $maintain-observability 从 Issue #123 出发，核对验收条件、PR、CI 和部署记录。只读查询，回放在隔离环境中进行。
 
-[单系统调查任务](skills/maintain-observability/references/investigate.md)还会引用外部 Skill `writing-for-agents` 及其配套的 `SKILL-MECHANICS.md`，需另行提供。
-
 ### 产出
 
 - `.agents/skills/project-observability/SKILL.md` 和系统页，供后续按需求、用例或线上版本查证。
